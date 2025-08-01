@@ -28,6 +28,7 @@ document.getElementById(
 let item3 = (4 + 6 + 9) / 77;
 document.getElementById("item3").textContent += ` (4 + 6 + 9) / 77 = ${item3}`;
 
+// item 4
 let a = 10;
 document.getElementById("item4a").textContent += ` a = ${a}`;
 
@@ -36,3 +37,9 @@ document.getElementById("item4b").textContent += ` a = ${a}`;
 
 let b = 7 * a;
 document.getElementById("item4c").textContent += ` 7 * a = ${b}`;
+
+// item 5
+const max = 57;
+const actual = max - 13;
+const percentage = (actual / max) * 100;
+document.getElementById("item5").textContent += ` Percentage: ${percentage}%`;
