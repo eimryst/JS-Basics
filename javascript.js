@@ -24,3 +24,6 @@ let item2 = 1 + 1 + 2 + 3 + 5 + 8;
 document.getElementById(
   "item2"
 ).textContent += ` 1 + 1 + 2 + 3 + 5 + 8 = ${item2}`;
+
+let item3 = (4 + 6 + 9) / 77;
+document.getElementById("item3").textContent += ` (4 + 6 + 9) / 77 = ${item3}`;
