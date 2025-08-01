@@ -27,3 +27,12 @@ document.getElementById(
 
 let item3 = (4 + 6 + 9) / 77;
 document.getElementById("item3").textContent += ` (4 + 6 + 9) / 77 = ${item3}`;
+
+let a = 10;
+document.getElementById("item4a").textContent += ` a = ${a}`;
+
+a = 14;
+document.getElementById("item4b").textContent += ` a = ${a}`;
+
+let b = 7 * a;
+document.getElementById("item4c").textContent += ` 7 * a = ${b}`;
