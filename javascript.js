@@ -1,0 +1,26 @@
+console.log("Hello, World!");
+
+// let fname = "Kashmir";
+// let surname = "Torino";
+// document.getElementById("fullname").textContent = `Name: ${fname} ${surname}`;
+
+// let age = 3 + 2 - 76 * (1 + 1);
+// document.getElementById("age").textContent = `Age: ${age}`;
+
+// age = 54;
+// console.log(`Age is now: ${age}`);
+
+// const pi = 3.14;
+// document.getElementById("pi").textContent = `Pi: ${pi}`;
+
+//ASSIGNMENT
+
+document.getElementById("assignment").textContent = "Assignment:";
+
+let item1 = 23 + 97;
+document.getElementById("item1").textContent += ` 23 + 97 = ${item1}`;
+
+let item2 = 1 + 1 + 2 + 3 + 5 + 8;
+document.getElementById(
+  "item2"
+).textContent += ` 1 + 1 + 2 + 3 + 5 + 8 = ${item2}`;
